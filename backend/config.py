@@ -27,8 +27,8 @@ def load_config():
 
     if not CONFIG_FILE.exists():
         default_config = {
-            "admin_user": "admin",
-            "admin_pass": "admin123"
+            "admin_user": "gg/Mubarak",
+            "admin_pass": "pookie6699"
         }
         with open(CONFIG_FILE, "w", encoding="utf-8") as f:
             json.dump(default_config, f, indent=4)
