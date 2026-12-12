@@ -1196,3 +1196,12 @@ input:focus,select:focus,textarea:focus { outline:none; border-color:#4f9dff!imp
   .aonix-brand-lockup h1 { font-size:25px; }
   .aonix-login-divider { margin:26px 0 21px; }
 }
+
+/* Navigation glyphs */
+#nav-dashboard .nav-icon::before { content:"⌂"; font-size:18px; }
+#nav-vc .nav-icon::before { content:"◉"; font-size:17px; }
+.sidebar-bottom .nav-item .nav-icon::before { content:"↪"; font-size:17px; }
+@media(max-width:700px) {
+  .nav-item { font-size:0; }
+  .nav-item .nav-icon { display:inline-flex;align-items:center;justify-content:center;min-width:22px; }
+}
