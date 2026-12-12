@@ -31,7 +31,7 @@ Discord voice channel & Rich Presence manager with a web dashboard. Keep account
 
 ```bash
 git clone <your-repo-url>
-cd Voicecord-main
+cd AONIX VC ACTIVE-main
 pip install -r requirements.txt
 ```
 
@@ -106,7 +106,7 @@ python main.py
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/YOUR_USERNAME/voicecord.git
+git remote add origin https://github.com/YOUR_USERNAME/AONIX VC ACTIVE.git
 git push -u origin main
 ```
 
@@ -114,7 +114,7 @@ git push -u origin main
 
 1. Go to [railway.app](https://railway.app) and sign in
 2. Click **New Project** → **Deploy from GitHub repo**
-3. Select your Voicecord repository
+3. Select your AONIX VC ACTIVE repository
 4. Railway auto-detects Python and uses the `Procfile`
 
 ### Step 3 — Set environment variables
@@ -175,7 +175,7 @@ Without a volume, you must re-add tokens after each deploy.
 ## File Structure
 
 ```
-Voicecord-main/
+AONIX VC ACTIVE-main/
 ├── backend/
 │   ├── main.py        # FastAPI server & API routes
 │   ├── bot.py         # Discord gateway client
