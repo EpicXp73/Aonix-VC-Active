@@ -1,4 +1,4 @@
-# Voicecord
+# Aonix VC Active
 
 Discord voice channel & Rich Presence manager with a web dashboard. Keep accounts online, set custom status/RPC, and join voice channels automatically.
 
